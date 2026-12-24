@@ -1,0 +1,44 @@
+# Node / Frontend dependencies and build output
+node_modules/
+frontend/node_modules/
+dist/
+build/
+frontend/dist/
+frontend/build/
+*.local
+
+# Python virtual environments and compiled bytecode
+.venv/
+venv/
+env/
+ENV/
+python-ai/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Downloaded EasyOCR pretrained model weights (auto-downloaded at runtime)
+python-ai/models/
+*.pth
+*.pt
+*.onnx
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Backup archives
+*.zip
+*.7z
+*.tar.gz
+*.rar
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
